@@ -31,11 +31,6 @@ I work with **Python, Django, React, JavaScript, and TypeScript**, and keep lear
 ## 📊 GitHub Stats
 
 <p>
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=gajeramokshang-droid&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="Mokshang's GitHub statistics">
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gajeramokshang-droid&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages">
-</p>
-
-<p>
 <img src="https://streak-stats.demolab.com?user=gajeramokshang-droid&theme=tokyonight&hide_border=true" alt="GitHub contribution streak">
 </p>
 
