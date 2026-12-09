@@ -7,7 +7,7 @@ I work with **Python, Django, React, JavaScript, and TypeScript**, and keep lear
 ## 🌐 Socials
 
 <a href="https://www.linkedin.com/in/mokshanggajera/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-<a href="mailto:gajeramokshang@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+<a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=gajeramokshang%40gmail.com"><img src="https://img.shields.io/badge/Email-gajeramokshang%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email gajeramokshang@gmail.com"></a>
 <a href="https://github.com/gajeramokshang-droid"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
 
 ## 💻 Tech Stack
